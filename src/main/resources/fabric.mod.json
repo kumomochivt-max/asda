@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "kumomochi_death",
+  "version": "${version}",
+  "name": "KumoMochi Death Animation",
+  "description": "Pantalla completa de muerte para KumoMochiVT con animacion de parpadeo y paso automatico a modo espectador.",
+  "authors": [
+    "KumoMochiVT"
+  ],
+  "contact": {
+    "homepage": "https://twitch.tv/kumomochivt"
+  },
+  "license": "MIT",
+  "icon": "assets/kumomochi_death/textures/gui/avatar_open.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.kumomochivt.deathanim.KumoMochiDeathMod"
+    ],
+    "client": [
+      "com.kumomochivt.deathanim.client.KumoMochiDeathClient"
+    ]
+  },
+  "mixins": [
+    "kumomochi_death.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

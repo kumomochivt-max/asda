@@ -1,0 +1,5 @@
+{
+  "text.kumomochi_death.title": "YOU DIED!",
+  "text.kumomochi_death.subtitle": "Switching to Spectator Mode...",
+  "text.kumomochi_death.countdown": "[!] You fell in battle! Spectator mode in %d... %d... %d..."
+}
